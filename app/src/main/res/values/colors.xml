@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Atlas web palette — exact matches from atlas-auth.html CSS variables -->
+    <color name="atlas_ink">#0A0C10</color>
+    <color name="atlas_graphite">#2A2E37</color>
+    <color name="atlas_gold">#C9A24B</color>
+    <color name="atlas_emerald">#0F5132</color>
+    <color name="atlas_blue">#2F5EFF</color>
+
+    <!-- Surfaces -->
+    <color name="atlas_paper">#FFFFFF</color>
+    <color name="atlas_paper_2">#F4F4F5</color>
+    <color name="atlas_card">#FFFFFF</color>
+
+    <!-- Borders -->
+    <color name="atlas_line">#E2E2E5</color>
+    <color name="atlas_line_strong">#EBEBED</color>
+
+    <!-- Text -->
+    <color name="atlas_ink_text">#0A0C10</color>
+    <color name="atlas_muted">#8B8D93</color>
+    <color name="atlas_muted_2">#A6A8AD</color>
+
+    <!-- Semantic -->
+    <color name="atlas_red">#C0392B</color>
+    <color name="atlas_red_deep">#9B2335</color>
+    <color name="atlas_green">#0F5132</color>
+    <color name="atlas_green_soft">#140F5132</color>
+    <color name="atlas_green_border">#470F5132</color>
+    <color name="atlas_blue_soft">#142F5EFF</color>
+
+    <!-- Legacy aliases -->
+    <color name="atlas_ink_2">#2A2E37</color>
+    <color name="atlas_ink_3">#1B3B52</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

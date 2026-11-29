@@ -1,0 +1,27 @@
+package com.atlas.app.presentation.theme
+
+import androidx.compose.ui.graphics.Color
+
+val Ink = Color(0xFF0A0C10)
+val Graphite = Color(0xFF2A2E37)
+val Paper = Color(0xFFFFFFFF)
+val Paper2 = Color(0xFFF4F4F5)
+val Gold = Color(0xFFC9A24B)
+val Emerald = Color(0xFF0F5132)
+val ElectricBlue = Color(0xFF2F5EFF)
+val Line = Color(0xFFE2E2E5)
+val Muted = Color(0xFF8B8D93)
+val Muted2 = Color(0xFFA6A8AD)
+val ErrorRed = Color(0xFFC0392B)
+val InkSurface = Color(0xFF12151C)
+val InkLine = Color(0xFF262B35)
+val InkMuted = Color(0xFF9DA1A9)
+val GoldSoft = Color(0x1FC9A24B)
+val EmeraldSoft = Color(0x140F5132)
+val BlueSoft = Color(0x142F5EFF)
+val RedSoft = Color(0x14C0392B)
+val GraphiteSoft = Color(0x142A2E37)
+val ErrorRedDark = Color(0xFFE28173)
+val EmeraldBright = Color(0xFF5CBF8F)
+val BlueBright = Color(0xFF8FA6FF)
+val GraphiteBright = Color(0xFFB9BEC7)
